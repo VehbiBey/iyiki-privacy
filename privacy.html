@@ -3,139 +3,310 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İyi Ki - Gizlilik Politikası</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        :root {
-            --primary-color: #4a90e2;
-            --text-color: #2c3e50;
-            --bg-color: #f4f7f6;
-        }
-        body { 
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            margin: 0;
-            padding: 0;
-        }
-        .privacy-content {
-            background: white;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-        }
-        h1 { 
-            color: var(--primary-color); 
-            border-bottom: 2px solid var(--primary-color);
-            padding-bottom: 10px;
-            text-align: center;
-            font-weight: 700;
-        }
-        h2 { 
-            color: #34495e; 
-            margin-top: 30px;
-            display: flex;
-            align-items: center;
-            font-weight: 600;
-            font-size: 1.5rem;
-        }
-        h2::before {
-            content: "•";
-            color: var(--primary-color);
-            margin-right: 10px;
-            font-size: 1.5em;
-        }
-        p, li { font-size: 1.1em; color: #555; line-height: 1.8; }
-        .update-date { 
-            text-align: center; 
-            font-style: italic; 
-            color: #888; 
-            margin-bottom: 30px;
-        }
-        .contact-box {
-            background: #eef2f7;
-            padding: 24px;
-            border-left: 5px solid var(--primary-color);
-            margin-top: 40px;
-            border-radius: 0 8px 8px 0;
-        }
-    </style>
+    <title>İyi Ki — Gizlilik Politikası</title>
+    <meta name="description" content="İyi Ki doğum günü hatırlatma uygulamasının gizlilik politikası. Verileriniz yalnızca cihazınızda saklanır, buluta aktarılmaz ve üçüncü taraflarla paylaşılmaz.">
+    <link rel="canonical" href="./">
+    <meta name="theme-color" content="#4f46e5">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='10' fill='url(%23g)'/%3E%3Cpath d='M20 11.5c1.5 2.2 2.4 3.6 2.4 4.8a2.4 2.4 0 1 1-4.8 0c0-1.2.9-2.6 2.4-4.8zm-7 9.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6.5a2 2 0 0 1-2 2H15a2 2 0 0 1-2-2V21z' fill='%23ffffff'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
 </head>
-<body class="bg-gray-50">
+<body>
+    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">İçeriğe geç</a>
 
-    <nav class="bg-white shadow-sm sticky top-0 z-50">
-        <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
-            <span class="text-xl font-bold text-blue-600">Mehmet Vehbi Demir</span> 
-            <div class="space-x-6">
-                <a href="index.html" class="text-gray-500 hover:text-blue-600 transition font-medium">Ana Sayfa</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand" id="top">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+                        <defs>
+                            <linearGradient id="brandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#4f46e5"/>
+                                <stop offset="100%" stop-color="#7c3aed"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="40" height="40" rx="10" fill="url(#brandGrad)"/>
+                        <path d="M20 9.5c1.6 2.2 2.4 3.6 2.4 4.8a2.4 2.4 0 1 1-4.8 0c0-1.2.8-2.6 2.4-4.8z" fill="#fde68a"/>
+                        <rect x="11.5" y="19" width="17" height="10.5" rx="2.5" fill="#ffffff"/>
+                        <path d="M11.5 23.2c2.1 1.4 4.2 1.4 6.3 0 1.5-1 2.9-1 4.4 0 2.1 1.4 4.2 1.4 6.3 0" stroke="#4f46e5" stroke-width="1.6" stroke-linecap="round"/>
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name" data-i18n="brand_name">İyi Ki</span>
+                    <span class="brand-divider" aria-hidden="true">/</span>
+                    <span class="brand-subtitle" data-i18n="brand_subtitle">Gizlilik Politikası</span>
+                </span>
+            </a>
+
+            <div class="header-actions">
+                <div class="lang-switch" role="group" aria-label="Dil seçimi" data-i18n-aria="lang_group_label">
+                    <button type="button" class="lang-btn is-active" data-lang="tr" aria-pressed="true">TR</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+
+                <button type="button" id="print-btn" class="icon-btn" aria-label="Gizlilik politikasını yazdır" data-i18n-aria="print_aria">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 6 2 18 2 18 9"/>
+                        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                        <rect x="6" y="14" width="12" height="8"/>
+                    </svg>
+                    <span class="print-label" data-i18n="print_label">Yazdır</span>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <main class="max-w-5xl mx-auto px-4 py-12">
-        <div class="privacy-content">
-            <h1>İyi Ki - Gizlilik Politikası</h1>
-            <p class="update-date">Son Güncelleme: 11 Şubat 2026</p>
-            
-            <p class="mb-6 text-center text-gray-700">
-                <strong>İyi Ki</strong> ("biz", "uygulama"), kullanıcılarımızın gizliliğine ve verilerinin güvenliğine sarsılmaz bir bağlılık duymaktadır.
+    <main id="main-content" class="container">
+        <section class="hero" aria-labelledby="policy-heading">
+            <div class="hero-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                </svg>
+                <span data-i18n="hero_badge">Gizlilik Öncelikli Tasarım</span>
+            </div>
+
+            <h1 id="policy-heading" data-i18n="hero_title">İyi Ki — Gizlilik Politikası</h1>
+            <p class="hero-lead" data-i18n="hero_lead">
+                İyi Ki, doğum günlerini kolayca takip etmenizi sağlayan bir mobil uygulamadır. Kullanıcı gizliliğine saygı duyar; verilerinizi yalnızca cihazınızda tutar ve sunuculara aktarmaz.
             </p>
 
-            <section class="mb-8">
-                <h2>1. Toplanan Bilgiler</h2>
-                <p>Uygulamamızın temel amacı doğum günlerini takip etmektir. Sadece aşağıdaki verileri işleriz:</p>
-                <ul class="list-disc ml-8 mt-2 space-y-2">
-                    <li><strong>Kullanıcı Tarafından Sağlanan Veriler:</strong> Uygulama içine manuel olarak kaydettiğiniz ad, soyad ve doğum tarihi bilgileri.</li>
-                    <li><strong>Log Verileri:</strong> Uygulama çökmesi durumunda anonim teknik hata raporları.</li>
-                </ul>
-            </section>
-
-            <section class="mb-8">
-                <h2>2. Verilerin İşlenme Amacı</h2>
-                <p>Topladığımız kısıtlı veriler yalnızca şu amaçlar için kullanılır:</p>
-                <ul class="list-disc ml-8 mt-2 space-y-2">
-                    <li>Cihazınızda yerel bildirimler aracılığıyla doğum günlerini hatırlatmak.</li>
-                    <li>Uygulama performansını optimize etmek.</li>
-                </ul>
-            </section>
-
-            <section class="mb-8">
-                <h2>3. Veri Saklama ve Güvenlik</h2>
-                <p>Bir geliştirici olarak siber güvenlik prensiplerini ("Security by Design") benimsiyoruz:</p>
-                <ul class="list-disc ml-8 mt-2 space-y-2">
-                    <li><strong>Yerel Depolama:</strong> Veriler sadece cihazınızın güvenli depolama alanında tutulur.</li>
-                    <li><strong>Bulut Aktarımı Yok:</strong> Verileriniz hiçbir uzak sunucuya (Cloud) gönderilmez.</li>
-                    <li><strong>Erişim Kontrolü:</strong> Uygulama, gereksiz sistem izinlerini (Konum, Kamera vb.) talep etmez.</li>
-                </ul>
-            </section>
-
-            <section class="mb-8">
-                <h2>4. Üçüncü Taraf Paylaşımı</h2>
-                <p>Verileriniz hiçbir şart altında üçüncü şahıslara satılmaz veya ticari amaçla paylaşılmaz.</p>
-            </section>
-
-            <section class="mb-8">
-                <h2>5. Kullanıcı Hakları</h2>
-                <p>Verileriniz üzerinde tam kontrole sahipsiniz. Uygulamayı kaldırarak tüm verilerin cihazdan kalıcı olarak silinmesini sağlayabilirsiniz.</p>
-            </section>
-
-            <div class="contact-box">
-                <h2 class="mt-0">6. İletişim</h2>
-                <p>Sorularınız için bizimle iletişime geçebilirsiniz:</p>
-                <p class="mt-2 text-blue-600 font-medium">
-                    <i class="fas fa-envelope mr-2"></i>mehvehdem@gmail.com
-                </p>
-                <p class="mt-1 text-gray-700">
-                    <i class="fab fa-github mr-2"></i><a href="https://github.com/VehbiBey" target="_blank" class="hover:underline">@VehbiBey</a>
-                </p>
+            <div class="hero-meta">
+                <span class="meta-pill">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span data-i18n="meta_updated_label">Son Güncelleme:</span>
+                    <strong data-i18n="meta_updated_date">11 Şubat 2026</strong>
+                </span>
+                <span class="meta-pill" data-i18n="meta_scope">Çevrimdışı &amp; Yerel Depolama</span>
             </div>
+        </section>
+
+        <section class="highlights-grid" aria-label="Özet">
+            <article class="highlight-card">
+                <div class="highlight-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                        <line x1="12" y1="18" x2="12.01" y2="18"/>
+                    </svg>
+                </div>
+                <h2 data-i18n="card_local_title">%100 Cihaz İçi Depolama</h2>
+                <p data-i18n="card_local_desc">
+                    Eklediğiniz ad, soyad ve doğum tarihi bilgileri yalnızca kendi cihazınızın güvenli depolama alanında saklanır.
+                </p>
+            </article>
+
+            <article class="highlight-card">
+                <div class="highlight-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                        <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                        <line x1="1" y1="1" x2="23" y2="23"/>
+                    </svg>
+                </div>
+                <h2 data-i18n="card_noads_title">Takip ve Veri Satışı Yok</h2>
+                <p data-i18n="card_noads_desc">
+                    Kişisel verileriniz uzak sunuculara gönderilmez, üçüncü taraflara satılmaz ve reklam amacıyla paylaşılmaz.
+                </p>
+            </article>
+
+            <article class="highlight-card">
+                <div class="highlight-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                </div>
+                <h2 data-i18n="card_perms_title">Minimum İzin İlkesi</h2>
+                <p data-i18n="card_perms_desc">
+                    Uygulama yalnızca doğum günü hatırlatmaları için gerekli olan yerel bildirimleri kullanır; konum veya kamera istemez.
+                </p>
+            </article>
+        </section>
+
+        <div class="policy-layout">
+            <aside class="toc-panel" aria-label="İçindekiler">
+                <p class="toc-title" data-i18n="toc_title">İçindekiler</p>
+                <nav>
+                    <ul class="toc-list">
+                        <li>
+                            <a href="#section-collected" class="toc-link is-active">
+                                <span class="toc-num">01</span>
+                                <span data-i18n="toc_1">Toplanan Bilgiler</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#section-purpose" class="toc-link">
+                                <span class="toc-num">02</span>
+                                <span data-i18n="toc_2">Verilerin İşlenme Amacı</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#section-security" class="toc-link">
+                                <span class="toc-num">03</span>
+                                <span data-i18n="toc_3">Veri Saklama ve Güvenlik</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#section-sharing" class="toc-link">
+                                <span class="toc-num">04</span>
+                                <span data-i18n="toc_4">Üçüncü Taraf Paylaşımı</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#section-rights" class="toc-link">
+                                <span class="toc-num">05</span>
+                                <span data-i18n="toc_5">Kullanıcı Hakları</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#section-changes" class="toc-link">
+                                <span class="toc-num">06</span>
+                                <span data-i18n="toc_6">Politika Değişiklikleri</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#section-contact" class="toc-link">
+                                <span class="toc-num">07</span>
+                                <span data-i18n="toc_7">İletişim</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <article class="policy-card">
+                <section id="section-collected" class="policy-section">
+                    <div class="section-header">
+                        <span class="section-num">01</span>
+                        <h2 data-i18n="s1_title">1. Toplanan Bilgiler</h2>
+                    </div>
+                    <p data-i18n="s1_intro">
+                        İyi Ki uygulamasının temel amacı doğum günlerini takip etmektir. Uygulama yalnızca şu verileri işler:
+                    </p>
+                    <ul class="policy-list">
+                        <li data-i18n-html="s1_item_1">
+                            <strong>Kullanıcı Tarafından Sağlanan Veriler:</strong> Uygulama içine manuel olarak kaydettiğiniz ad, soyad ve doğum tarihi bilgileri.
+                        </li>
+                        <li data-i18n-html="s1_item_2">
+                            <strong>Teknik Hata Kayıtları:</strong> Uygulamanın çökmesi durumunda kararlılığı artırmak amacıyla oluşturulan anonim teknik hata raporları.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="section-purpose" class="policy-section">
+                    <div class="section-header">
+                        <span class="section-num">02</span>
+                        <h2 data-i18n="s2_title">2. Verilerin İşlenme Amacı</h2>
+                    </div>
+                    <p data-i18n="s2_intro">İşlenen sınırlı veriler yalnızca aşağıdaki amaçlar doğrultusunda kullanılır:</p>
+                    <ul class="policy-list">
+                        <li data-i18n="s2_item_1">
+                            Cihazınızda yerel bildirimler aracılığıyla doğum günlerini zamanında hatırlatmak.
+                        </li>
+                        <li data-i18n="s2_item_2">
+                            Uygulama performansını ve kararlılığını iyileştirmek.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="section-security" class="policy-section">
+                    <div class="section-header">
+                        <span class="section-num">03</span>
+                        <h2 data-i18n="s3_title">3. Veri Saklama ve Güvenlik</h2>
+                    </div>
+                    <p data-i18n="s3_intro">
+                        İyi Ki uygulaması "Security by Design" (Tasarımdan İtibaren Güvenlik) prensiplerini benimser:
+                    </p>
+                    <ul class="policy-list">
+                        <li data-i18n-html="s3_item_1">
+                            <strong>Yerel Depolama:</strong> Kaydedilen veriler yalnızca cihazınızın güvenli depolama alanında tutulur.
+                        </li>
+                        <li data-i18n-html="s3_item_2">
+                            <strong>Bulut Aktarımı Yok:</strong> Doğum günü kayıtlarınız hiçbir uzak sunucuya veya bulut ortamına gönderilmez.
+                        </li>
+                        <li data-i18n-html="s3_item_3">
+                            <strong>Erişim Kontrolü:</strong> Uygulama, işleviyle ilgisi olmayan gereksiz sistem izinlerini (Konum, Kamera, Mikrofon vb.) talep etmez.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="section-sharing" class="policy-section">
+                    <div class="section-header">
+                        <span class="section-num">04</span>
+                        <h2 data-i18n="s4_title">4. Üçüncü Taraf Paylaşımı</h2>
+                    </div>
+                    <p data-i18n="s4_body">
+                        Verileriniz hiçbir şart altında üçüncü şahıslara veya kurumlara satılmaz, kiralanmaz ve ticari amaçlarla paylaşılmaz.
+                    </p>
+                </section>
+
+                <section id="section-rights" class="policy-section">
+                    <div class="section-header">
+                        <span class="section-num">05</span>
+                        <h2 data-i18n="s5_title">5. Kullanıcı Hakları ve Veri Silme</h2>
+                    </div>
+                    <p data-i18n="s5_body">
+                        Verileriniz üzerinde tam kontrole sahipsiniz. Uygulama içindeki kayıtları dilediğiniz zaman silebilir veya uygulamayı cihazınızdan kaldırarak tüm yerel verilerin kalıcı olarak silinmesini sağlayabilirsiniz.
+                    </p>
+                </section>
+
+                <section id="section-changes" class="policy-section">
+                    <div class="section-header">
+                        <span class="section-num">06</span>
+                        <h2 data-i18n="s6_title">6. Politika Değişiklikleri</h2>
+                    </div>
+                    <p data-i18n="s6_body">
+                        Bu gizlilik politikası gerektiğinde güncellenebilir. Yapılan değişiklikler bu sayfada yayımlanır ve sayfanın üst kısmındaki "Son Güncelleme" tarihi buna göre yenilenir.
+                    </p>
+                </section>
+
+                <section id="section-contact" class="policy-section">
+                    <div class="section-header">
+                        <span class="section-num">07</span>
+                        <h2 data-i18n="s7_title">7. İletişim</h2>
+                    </div>
+                    <p data-i18n="s7_intro">
+                        Bu gizlilik politikası veya uygulamanın veri uygulamaları hakkında sorularınız için aşağıdaki e-posta adresi üzerinden iletişime geçebilirsiniz:
+                    </p>
+
+                    <div class="contact-card">
+                        <div class="contact-info">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <span class="contact-label" data-i18n="contact_email_label">Gizlilik İletişim E-Postası</span>
+                                <a id="contact-email-link" class="contact-email" href="mailto:mehvehdem@gmail.com">mehvehdem@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <button type="button" id="copy-email-btn" class="copy-btn" aria-label="E-posta adresini panoya kopyala" data-i18n-aria="copy_aria">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                            </svg>
+                            <span class="copy-btn-text" data-i18n="copy_btn">E-Postayı Kopyala</span>
+                        </button>
+                    </div>
+                </section>
+            </article>
         </div>
     </main>
 
-    <footer class="py-8 text-center text-gray-400 text-sm">
-        &copy; 2026 İyi Ki App. Tüm hakları saklıdır.
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-copy" data-i18n="footer_copy">© 2026 İyi Ki. Tüm hakları saklıdır.</p>
+            <a href="#top" class="back-to-top">
+                <span data-i18n="back_to_top">Yukarı Dön</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="12" y1="19" x2="12" y2="5"/>
+                    <polyline points="5 12 12 5 19 12"/>
+                </svg>
+            </a>
+        </div>
     </footer>
-
 </body>
 </html>
